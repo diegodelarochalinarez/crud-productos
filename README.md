@@ -5,15 +5,28 @@ Este proyecto es un crud de productos desarrollado con las tecnologias de NestJS
 ## Funcionalidades
 
 - Inicio de sesión
-- Filtrado desde el front end
-- Validaciones de campos (front y back)
-- Protección de endpoint
+  ### Credenciales válidas
+```json
+{
+  usuario: admin
+  contraseña: password
+}
+```
+  <img width="432" height="353" alt="image" src="https://github.com/user-attachments/assets/5aec2019-770d-4481-b560-9d2355028e98" />
+  
 - Crear, Actualizar, Listar productos
+  <img width="1640" height="447" alt="image" src="https://github.com/user-attachments/assets/2603b9ce-af1c-47f5-9f34-db3de9947a31" />
+  
+- Validaciones de campos (front y back)
+  <img width="791" height="640" alt="image" src="https://github.com/user-attachments/assets/a5fe0251-9ac0-479d-9694-d3e2e5babe65" />
+  
+- Filtrado desde el front end
+- Protección de endpoint
 - Borrado lógico de la tabla products
 
 ## Instalación en local
 
-Hay que renombrar los archivos con las variables de entorno
+Hay que renombrar los archivos con las variables de entorno (.env.example -> .env)
 
 Para iniciar el contenedor con la imagen de PostgreSQL en docker
 
@@ -109,7 +122,7 @@ Actualiza los atributos de un producto existente.
 
 ```json
   {
-    "productoId: 1',
+    "productoId": "1",
     "nombre": "iPhone 17",
     "descripcion": "Smarthpone gama alta",
     "precio": 24000,
