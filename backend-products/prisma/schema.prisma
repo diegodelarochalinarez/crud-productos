@@ -1,0 +1,24 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model Producto {
+  productoId Int @id @default(autoincrement())
+  nombre String
+  descripcion String
+  precio Decimal
+  stock Int
+  maxStock Int
+  minStock Int
+  eliminado Boolean @default(false)
+  @@map("products")
+}
+
+model Usuario {
+  username String @id
+  password String
+}
